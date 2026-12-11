@@ -1,0 +1,9 @@
+CleanShare practice transcript — all details below are fictional.
+
+User: Help me draft a project update. You can reach our sample contact at demo.person@example.test or call +1 (415) 555-0137.
+Assistant: Sure. I can draft that for Project Juniper.
+
+User: The email demo.person@example.test appears again in the notes. My local files are C:\Users\sample.user\Documents\CleanShare\draft.txt and /home/sample.user/notes/private.md.
+Assistant: The fake API key is sk-proj-FAKE0000000000000000000000000000. The fake bearer token is Bearer fake.token.value.ABCDEFGHIJKLMNOP.
+
+User: Please remove Project Juniper too before I share this.
